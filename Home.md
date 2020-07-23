@@ -17,4 +17,11 @@ Being able to start a scrip from a file in a SD card or by opening a session via
 
 `x = PlusTwo (x)`
 
-## implementation
+## The road
+the steps for executing interpreted code in any environment can be simplified as:
+
+
+see the following references:
+* https://en.wikipedia.org/wiki/Lexical_analysis
+* https://en.wikipedia.org/wiki/Abstract_syntax_tree
+* https://tomassetti.me/parsing-in-javascript/
