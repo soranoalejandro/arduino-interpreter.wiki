@@ -18,10 +18,12 @@ Being able to start a scrip from a file in a SD card or by opening a session via
 `x = PlusTwo (x)`
 
 ## The road
-the steps for executing interpreted code in any environment can be simplified as:
+In a nutshell, this is the processing expected for this project:
+![Lexer and parser](https://github.com/soranoalejandro/arduino-interpreter/blob/master/Images/parser%20and%20lexer%20diagram.png?raw=true)
 
-
-see the following references:
+see the following references to get a more general idea:
 * https://en.wikipedia.org/wiki/Lexical_analysis
 * https://en.wikipedia.org/wiki/Abstract_syntax_tree
 * https://tomassetti.me/parsing-in-javascript/
+
+.
