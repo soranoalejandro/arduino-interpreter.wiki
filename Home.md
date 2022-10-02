@@ -19,7 +19,7 @@ Being able to start a scrip from a file in a SD card or by opening a session via
 
 ## The road
 In a nutshell, this is the processing expected for this project:
-![Lexer and parser](https://github.com/soranoalejandro/arduino-interpreter/blob/master/Images/parser%20and%20lexer%20diagram.png?raw=true)
+![Lexer and parser](https://github.com/soranoalejandro/arduino-interpreter/blob/master/reference/1%20ref%20images/1%20Intro/3%20parser%20and%20lexer%20diagram.png?raw=true)
 
 see the following references to get a more general idea:
 * https://en.wikipedia.org/wiki/Lexical_analysis
